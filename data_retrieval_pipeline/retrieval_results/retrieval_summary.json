@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-06-24T18:56:45.759580",
+  "query": "give me the definitions of docker ?",
+  "results_count": 10,
+  "generated_answer": "Based on the provided context, Docker can be defined as follows:\n\nDocker is at the heart of the container ecosystem and refers both to the Docker platform and the company Docker, Inc. The Docker platform is a collection of technologies that make it easy to create, manage, and orchestrate containerized applications. It allows users to build images, run and manage standalone containers, and deploy multi-container applications. The company Docker, Inc., behind the platform, started as a PaaS provider called dotCloud, which developed the original Docker tool to deploy and manage containers. The term \"Docker\" originally is a British expression short for \"dock worker,\" referring to someone who loads and unloads cargo from ships.",
+  "retrieved_documents": [
+    {
+      "rank": 1,
+      "score": 0.663098335,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 276,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p276-c1",
+      "text_preview": "T erminology 269 Term Definition (according to Nigel) Docker Hub High-performance OCI-compliant image registry. Docker Hub has over 57PB of storage and handles an average of 30K requests per second. D..."
+    },
+    {
+      "rank": 2,
+      "score": 0.645685852,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 20,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p20-c1",
+      "text_preview": "2: Docker and container-related standards and projects This chapter introduces you to Docker and some of the most important standards and projects shaping the container ecosystem. The goal is to lay s..."
+    },
+    {
+      "rank": 3,
+      "score": 0.623604715,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 275,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p275-c1",
+      "text_preview": "T erminology 268 Term Definition (according to Nigel) Container runtime Software running on every Docker node responsible for pulling container images, starting containers, stopping containers, and ot..."
+    },
+    {
+      "rank": 4,
+      "score": 0.610756934,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 273,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p273-c1",
+      "text_preview": "Terminology This glossary defines some of the most common Docker and container-related terms used in the book. If you think I\u2019ve missed anything important, ping me at ddd@nigelpoulton.com. Term Defini..."
+    },
+    {
+      "rank": 5,
+      "score": 0.601210654,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 279,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p279-c1",
+      "text_preview": "T erminology 272 Term Definition (according to Nigel) Open Container Initiative (OCI) Lightweight governance body responsible for creating and maintaining standards for low-level container technologie..."
+    },
+    {
+      "rank": 6,
+      "score": 0.599619806,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 51,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p51-c1",
+      "text_preview": "5: The Docker Engine 44 Do we still need the daemon At the time of writing, Docker has stripped most of the functionality out of the daemon. However, it still serves the Docker API. Chapter summary Th..."
+    },
+    {
+      "rank": 7,
+      "score": 0.595527828,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 43,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p43-c1",
+      "text_preview": "5: The Docker Engine In this chapter, we\u2019ll look under the hood of the Docker Engine. This chapter has a strong operations focus, and you can use Docker without knowing everything you\u2019re about to lear..."
+    },
+    {
+      "rank": 8,
+      "score": 0.595297396,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 4,
+      "chunk_index": 2,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p4-c2",
+      "text_preview": ". . . . . . . . . . . . . . 8 Hello Docker! . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 Docker and Windows . . . . . . . . . . . . . . . . . . . . . . . . . . ...."
+    },
+    {
+      "rank": 9,
+      "score": 0.589683652,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 274,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p274-c1",
+      "text_preview": "T erminology 267 Term Definition (according to Nigel) Capability Linux kernel technology used by Docker to create user accounts with the precise set of system access they need. Chatbot A computer prog..."
+    },
+    {
+      "rank": 10,
+      "score": 0.587872088,
+      "source": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "page": 21,
+      "chunk_index": 1,
+      "id": "Docker Deep Dive Zero to Docker in a Single Book (Nigel Poulton) (z-library.sk, 1lib.sk, z-lib.sk)-p21-c1",
+      "text_preview": "2: Docker and container-related standards and projects 14 In 2013, dotCloud dropped the struggling PaaS side of the business, rebranded as Docker, Inc., and focused on bringing Docker and containers t..."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Based on the provided context, Docker can be defined as follows:
+
+Docker is at the heart of the container ecosystem and refers both to the Docker platform and the company Docker, Inc. The Docker platform is a collection of technologies that make it easy to create, manage, and orchestrate containerized applications. It allows users to build images, run and manage standalone containers, and deploy multi-container applications. The company Docker, Inc., behind the platform, started as a PaaS provider called dotCloud, which developed the original Docker tool to deploy and manage containers. The term "Docker" originally is a British expression short for "dock worker," referring to someone who loads and unloads cargo from ships.
